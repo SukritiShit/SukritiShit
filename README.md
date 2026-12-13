@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Sukriti! 👋
 
-<!--
-**SukritiShit/SukritiShit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Information Technology Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm an Information Technology undergraduate interested in software development, programming and data analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech IT student, KIIT (2027)
+- 💻 Programming: Python, C, Java
+- 🗄️ Database: SQL, MySQL
+- 🤖 Interested in Machine Learning and Software Development
+- 🌱 Currently strengthening my problem-solving and programming skills.
+
+### Technical Skills
+
+- **Languages:** Python, C, Java
+- **Database:** MySQL, SQL
+- **Tools:** Git, GitHub, MySQL Workbench
+- **Other:** Machine Learning, Data Analysis
+
+### Projects
+
+- **Autism Detection Using Privacy-Preserving Data Mining** – Machine learning and privacy-preserving data analysis.
+  
+
+### Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/sukriti-s-29a372322)
